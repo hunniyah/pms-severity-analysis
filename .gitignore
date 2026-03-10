@@ -1,0 +1,57 @@
+# ── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ─────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ── Jupyter Notebooks ────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model files (optional: remove if you want to track the model) ──
+# *.pkl
+# *.joblib
+
+# ── Data files (keep dataset out of git if large or sensitive) ──
+dataset/*.xlsx
+dataset/*.csv
+
+# ── OS files ────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDEs ────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Streamlit ────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Environment variables ────────────────────
+.env
+*.env
+
+# ── Logs ────────────────────────────────────
+*.log
+logs/
+
+# ── Build / dist ─────────────────────────────
+dist/
+build/
+*.egg-info/
